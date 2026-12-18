@@ -1,0 +1,23 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'DM Sans', sans-serif;
+    text-align:center;
+}
+
+h1{
+    color:brown;
+    font-size: 56px;
+}
+
+p{
+    color: #333;
+    font-size: 18px;
+}
+
+input{
+    padding: 10px 20px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
